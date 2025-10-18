@@ -1,0 +1,5 @@
+enabled,practitioner,appointment_type,branch,subbranch,service_unit
+1,PRACT-0001,SHIFT Rehabilitation,Jeddah,Jeddah-Main Clinic,Room 1 - SC
+1,PRACT-0001,SHIFT HOME Visit,Jeddah,Jeddah-Main Clinic,Home
+0,PRACT-0002,SHIFT Rehabilitation,Jeddah,Jeddah-Main Clinic,Room 2 - SC
+
